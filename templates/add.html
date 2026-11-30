@@ -1,0 +1,82 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register Student</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        a {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Register Student</h1>
+
+    <form method="POST">
+
+        <label>Student Name:</label>
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Enter student name"
+            required
+        >
+
+        <label>Course:</label>
+
+        <input
+            type="text"
+            name="course"
+            placeholder="Enter course"
+            required
+        >
+
+        <label>Country:</label>
+
+        <input
+            type="text"
+            name="country"
+            placeholder="Enter country"
+            required
+        >
+
+        <button type="submit">
+            Register Student
+        </button>
+
+        <a href="{{ url_for('index') }}">
+            Cancel
+        </a>
+
+    </form>
+
+</body>
+</html>
+```
